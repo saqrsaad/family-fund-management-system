@@ -1,0 +1,202 @@
+/* ألوان حالات الطلب */
+.status-pending { background-color: #fff3cd; border-color: #ffeaa7; color: #856404; }
+.status-approved { background-color: #d1ecf1; border-color: #bee5eb; color: #0c5460; }
+.status-rejected { background-color: #f8d7da; border-color: #f5c6cb; color: #721c24; }
+
+/* Progress Bar */
+.progress-bar {
+    height: 8px;
+    background-color: #e9ecef;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.5s ease-in-out;
+}
+
+/* انتقالات */
+.sidebar-transition { transition: transform 0.3s ease-in-out; }
+.content-transition { transition: margin-right 0.3s ease-in-out; }
+
+
+/* أنماط إضافية */
+/*css/style.css*/
+html { 
+    scroll-behavior: smooth; 
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* إصلاح عرض الحاوية على الهواتف */
+.container {
+    width: 100%;
+    max-width: 100%;
+}
+
+@media (min-width: 640px) {
+    .container {
+        max-width: 640px;
+    }
+}
+
+@media (min-width: 768px) {
+    .container {
+        max-width: 768px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .container {
+        max-width: 1024px;
+    }
+}
+
+@media (min-width: 1280px) {
+    .container {
+        max-width: 1280px;
+    }
+}
+
+/* تخصيص شريط التمرير */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #0ea5e9;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #0284c7;
+}
+
+/* تأثيرات خاصة */
+.card-hover {
+    transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.gradient-text {
+    background: linear-gradient(90deg, #0ea5e9 0%, #d946ef 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.section-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(14, 165, 233, 0.3), transparent);
+    margin: 4rem auto;
+    max-width: 800px;
+}
+
+/* إصلاحات للهواتف */
+@media (max-width: 640px) {
+    .mobile-padding {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    .mobile-full-width {
+        width: 100vw;
+        position: relative;
+        left: 50%;
+        right: 50%;
+        margin-left: -50vw;
+        margin-right: -50vw;
+    }
+    
+    .mobile-text-center {
+        text-align: center;
+    }
+}
+
+/* تأثيرات الحركة */
+@keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+@keyframes slideUp {
+    0% { transform: translateY(20px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+.animate-slide-up {
+    animation: slideUp 0.6s ease-out;
+}
+
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+        
+        .card-shadow {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05), 0 1px 8px rgba(0, 0, 0, 0.08);
+        }
+        
+        .table-row-hover:hover {
+            background-color: rgba(59, 130, 246, 0.04);
+            transform: translateY(-1px);
+            transition: all 0.2s ease;
+        }
+        
+        .filter-card {
+            background: linear-gradient(to left, #ffffff 0%, #fafcff 100%);
+            border: 1px solid rgba(229, 231, 235, 0.8);
+        }
+        
+        @media (max-width: 768px) {
+            .mobile-responsive-table th, 
+            .mobile-responsive-table td {
+                padding: 12px 8px;
+                font-size: 0.875rem;
+            }
+            
+            .mobile-stack {
+                flex-direction: column;
+            }
+            
+            .mobile-text-center {
+                text-align: center;
+            }
+        }

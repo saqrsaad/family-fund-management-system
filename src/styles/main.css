@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "./theme.css";   
+@import "./fonts.css";    
+@import "./fontawesome-free-7.1.0-web/fontawesome-free-7.1.0-web/css/all.css";
